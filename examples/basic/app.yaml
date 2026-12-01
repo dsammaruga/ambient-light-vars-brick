@@ -1,0 +1,10 @@
+name: Ambient Light Vars basic
+description: Prints simulated illuminance readings from the Ambient Light Vars brick, configured through its variables.
+icon: 💡
+ports: []
+bricks:
+- ambient_labs:ambient_light_vars:
+    variables:
+      LIGHT_THRESHOLD_LUX: "150"
+      LIGHT_PERIOD_SEC: "3"
+      LIGHT_LABEL: "desk"

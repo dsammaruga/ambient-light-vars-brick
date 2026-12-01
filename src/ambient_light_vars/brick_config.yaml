@@ -1,0 +1,22 @@
+id: ambient_labs:ambient_light_vars
+version: 1.0.0
+name: Ambient Light Vars
+description: Reads an ambient light sensor and reports illuminance in lux with a dark/bright state, configured through brick variables. No container.
+category: miscellaneous
+author: Dario Sammaruga
+author_handle: dsammaruga
+brick_repo: https://github.com/dsammaruga/ambient-light-vars-brick
+license: MPL-2.0
+min_app_cli: 0.14.0
+icon: 💡
+supported_boards: [unoq, ventunoq]
+variables:
+  - name: LIGHT_THRESHOLD_LUX
+    description: Illuminance below which the environment is reported as dark
+    default_value: "100"
+  - name: LIGHT_PERIOD_SEC
+    description: Seconds between two readings
+    default_value: "2"
+  - name: LIGHT_LABEL
+    description: Label printed in front of every reading in the logs
+    default_value: "room"
