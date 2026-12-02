@@ -16,7 +16,6 @@ variables:
     default_value: "100"
   - name: LIGHT_PERIOD_SEC
     description: Seconds between two readings
-    default_value: "2"
   - name: LIGHT_LABEL
     description: Label printed in front of every reading in the logs
     default_value: "room"
