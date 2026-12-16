@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MPL-2.0
 
 from arduino.app_utils import App
-from ambient_light_vars import AmbientLightVars
+from ambient_labs.ambient_light_vars import AmbientLightVars
 
 
 def on_reading(reading):

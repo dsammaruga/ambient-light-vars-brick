@@ -1,6 +1,6 @@
 # Ambient Light Vars API
 
-`from ambient_light_vars import AmbientLightVars`
+`from ambient_labs.ambient_light_vars import AmbientLightVars`
 
 ## `Reading`
 
